@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/shaomingchan/ohmymv-specs/blob/main/schema/optical-bible.schema.json",
+  "title": "OHMYMV Optical Bible Schema",
+  "description": "5-dimension cinematography specification for keeping visual, lighting, and lens consistency across a full-length AI music video.",
+  "type": "object",
+  "required": ["profileId", "styleName", "schemaVersion", "dimensions"],
+  "additionalProperties": false,
+  "properties": {
+    "profileId": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "Lowercase snake_case identifier for the optical profile."
+    },
+    "styleName": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Human-readable name of the visual style."
+    },
+    "typicalGenre": {
+      "type": "string",
+      "description": "Recommended music genres for this optical profile."
+    },
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "dimensions": {
+      "type": "object",
+      "required": [
+        "opticalBasis",
+        "colorPalette",
+        "lightingTopology",
+        "motionDynamics",
+        "negativeGuardrails"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "opticalBasis": {
+          "type": "string",
+          "minLength": 10,
+          "description": "Camera body or film stock, focal length, lens physics, and highlight roll-off."
+        },
+        "colorPalette": {
+          "type": "string",
+          "minLength": 10,
+          "description": "Primary/secondary colors, shadow temperature, and grading restraint."
+        },
+        "lightingTopology": {
+          "type": "string",
+          "minLength": 10,
+          "description": "Motivated physical light sources, contrast ratios, and atmosphere."
+        },
+        "motionDynamics": {
+          "type": "string",
+          "minLength": 10,
+          "description": "Camera rig velocity and shot breathing restraint."
+        },
+        "negativeGuardrails": {
+          "type": "string",
+          "minLength": 5,
+          "description": "Visual artifacts explicitly excluded from the aesthetic."
+        }
+      }
+    },
+    "reference": {
+      "type": "string",
+      "format": "uri"
+    }
+  }
+}

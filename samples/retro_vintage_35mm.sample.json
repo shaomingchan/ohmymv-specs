@@ -1,0 +1,14 @@
+{
+  "profileId": "retro_vintage_35mm",
+  "styleName": "Retro 35mm Film",
+  "typicalGenre": "Indie folk / Acoustic ballad / Classic rock",
+  "schemaVersion": "1.0",
+  "dimensions": {
+    "opticalBasis": "35mm warm color negative film stock with 50mm vintage prime lens, subtle optical halation and organic grain",
+    "colorPalette": "Warm amber highlights, nostalgic golden tones, softly lifted vintage shadows",
+    "lightingTopology": "Low-angle golden-hour side light with motivated tungsten practicals indoors",
+    "motionDynamics": "Gentle handheld intimacy and unhurried tracking along the performer",
+    "negativeGuardrails": "sterile digital sharpness, neon cyberpunk glow, artificial 3d gloss"
+  },
+  "reference": "https://ohmymv.com"
+}

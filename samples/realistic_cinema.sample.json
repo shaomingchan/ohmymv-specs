@@ -1,0 +1,14 @@
+{
+  "profileId": "realistic_cinema",
+  "styleName": "Cinematic Realism",
+  "typicalGenre": "Narrative realism / Indie drama",
+  "schemaVersion": "1.0",
+  "dimensions": {
+    "opticalBasis": "35mm natural-light cinematography on ARRI Alexa 35 with spherical cinema prime lens, authentic depth of field, soft highlight roll-off",
+    "colorPalette": "Naturalistic film grade, balanced neutral temperature, organic shadow detail",
+    "lightingTopology": "Physically motivated window light or golden-hour sun with gentle ambient bounce",
+    "motionDynamics": "Measured cinematic dolly push-in and subtle organic handheld breathing",
+    "negativeGuardrails": "cgi, 3d render, plastic skin, oversaturated HDR"
+  },
+  "reference": "https://ohmymv.com"
+}

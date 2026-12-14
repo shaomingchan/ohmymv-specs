@@ -1,0 +1,14 @@
+{
+  "profileId": "nordic_minimalism",
+  "styleName": "Nordic Minimal",
+  "typicalGenre": "Melancholic indie / Art pop",
+  "schemaVersion": "1.0",
+  "dimensions": {
+    "opticalBasis": "Medium format cinema aesthetic with 80mm prime glass, clean geometric framing, restrained film grain",
+    "colorPalette": "Desaturated porcelain greys, cold northern slate blues, muted alabaster highlights",
+    "lightingTopology": "Diffused overcast northern daylight through tall architectural openings, soft flat ambient fill",
+    "motionDynamics": "Deliberate slow lateral glide and quiet static holds that let architecture breathe",
+    "negativeGuardrails": "warm neon, heavy orange teal, chaotic handheld shake, cluttered backgrounds"
+  },
+  "reference": "https://ohmymv.com"
+}
